@@ -14,7 +14,9 @@
 
 ## 简介
 
-`rust-tauri-chplus-ide` 是 [CH+ 中文编程语言](https://github.com/k4m7v2pz/chplus) 的桌面集成开发环境。提供语法高亮、代码编辑、文件管理、一键运行等功能。
+`rust-tauri-chplus-ide` 是 [CH+ 中文编程语言](https://github.com/abcdefgjh-li/chplus) 的桌面集成开发环境。提供语法高亮、代码编辑、文件管理、一键运行等功能。
+
+> **注意：** 本项目是 CH+ 语言的非官方 IDE。CH+ 语言本身由 [abcdefgjh-li](https://github.com/abcdefgjh-li) 开发，官方仓库：[https://github.com/abcdefgjh-li/chplus](https://github.com/abcdefgjh-li/chplus)。
 
 ### 特性
 
