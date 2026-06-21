@@ -1,0 +1,24 @@
+[package]
+name = "rust-tauri-chplus-ide"
+version = "1.0.0"
+description = "CH+ 中文编辑器 - Tauri Rust IDE"
+authors = ["CH+ Team"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "1", features = [] }
+
+[dependencies]
+tauri = { version = "1", features = ["dialog-all", "shell-open", "fs-all", "path-all"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+walkdir = "2"
+regex = "1"
+anyhow = "1"
+chrono = "0.4"
+notify = "6"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
