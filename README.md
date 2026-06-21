@@ -96,4 +96,4 @@ rust-tauri-chplus-ide/
 
 ## 许可证
 
-本项目使用 [Unlicense](LICENSE) — 公有领域奉献。你可以自由使用、修改、分发，包括商业用途。
+本项目使用 [AGPL v3.0 + Commons Clause 1.0](LICENSE) — 仅允许个人非商业用途。详见 [官方仓库许可](https://github.com/abcdefgjh-li/chplus/blob/main/LICENSE)。
